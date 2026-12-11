@@ -42,5 +42,8 @@
   "devDependencies": {
     "tailwindcss": "^3.4.10"
   },
-  "proxy": "http://localhost:5000"
+  "proxy": "http://localhost:5000",
+  "overrides": {
+    "websocket-driver": "^0.8.3"
+  }
 }
