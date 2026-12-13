@@ -6,7 +6,6 @@ import { User } from '../db/models/user.js';
 import express from "express";
 import dotenv from "dotenv";
 import cors from 'cors';
-import bodyParser from 'body-parser';
 
 import { userRoutes } from '../routes/user.js';
 import { messageRoutes } from '../routes/message.js';
@@ -26,7 +25,7 @@ describe('User Routes', () => {
   beforeAll(async () => {
     const app = express();
     app.use(cors());
-    app.use(bodyParser.json());
+    app.use(express.json());
 
     userRoutes(app);
     messageRoutes(app);
